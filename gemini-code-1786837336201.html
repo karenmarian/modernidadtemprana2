@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modernidad temprana, miradas, lecturas y otras indagaciones (pos)modernas</title>
+  <style>
+    :root {
+      --bg-color: #fcfbf9;
+      --text-color: #2c2c2c;
+      --accent-color: #8c2d19;
+      --sidebar-bg: #f2efe9;
+      --border-color: #e0dad0;
+      --font-main: 'Georgia', serif;
+      --font-sans: system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-main);
+      line-height: 1.6;
+    }
+
+    /* Sidebar Styling */
+    aside {
+      width: 320px;
+      background-color: var(--sidebar-bg);
+      border-right: 1px solid var(--border-color);
+      padding: 2rem 1.5rem;
+      flex-shrink: 0;
+    }
+
+    aside h2 {
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 1.5rem;
+      color: var(--accent-color);
+      font-family: var(--font-sans);
+    }
+
+    nav ul { list-style: none; }
+    nav li { margin-bottom: 0.5rem; }
+
+    nav a, nav details summary {
+      color: var(--text-color);
+      text-decoration: none;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: block;
+      padding: 0.4rem 0;
+    }
+
+    nav a:hover, nav summary:hover {
+      color: var(--accent-color);
+    }
+
+    nav ul ul {
+      padding-left: 1.2rem;
+      margin-top: 0.2rem;
+      border-left: 2px solid var(--border-color);
+    }
+
+    /* Content Area */
+    main {
+      flex-grow: 1;
+      padding: 4rem 3rem;
+      max-width: 900px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: normal;
+      color: var(--accent-color);
+      margin-bottom: 1.5rem;
+      line-height: 1.3;
+    }
+
+    .description {
+      font-size: 1.15rem;
+      color: #555;
+      border-left: 3px solid var(--accent-color);
+      padding-left: 1rem;
+      font-style: italic;
+    }
+
+    @media (max-width: 768px) {
+      body { flex-direction: column; }
+      aside { width: 100%; border-right: none; border-bottom: 1px solid var(--border-color); }
+      main { padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Sidebar -->
+  <aside>
+    <h2>Archivo Digital</h2>
+    <nav>
+      <ul>
+        <li><a href="#inicio"><strong>Inicio</strong></a></li>
+        
+        <!-- Miradas -->
+        <li>
+          <details open>
+            <summary><strong>Miradas</strong></summary>
+            <ul>
+              <li><a href="#exploraciones">Exploraciones vegetales; o, por favor, ¡¿alguien quiere pensar en los no-humanos?!</a></li>
+            </ul>
+          </details>
+        </li>
+
+        <!-- Para leer -->
+        <li>
+          <details>
+            <summary><strong>Para leer</strong></summary>
+            <ul>
+              <li><a href="#articulos">Artículos y ensayos</a></li>
+              <li><a href="#notas">Notas</a></li>
+              <li><a href="#traducciones">Traducciones</a></li>
+            </ul>
+          </details>
+        </li>
+
+        <!-- Voces -->
+        <li>
+          <details>
+            <summary><strong>Voces</strong></summary>
+            <ul>
+              <li><a href="#podcasts">Podcasts</a></li>
+              <li><a href="#audiolibros">Audiolibros</a></li>
+            </ul>
+          </details>
+        </li>
+
+        <!-- Celebraciones -->
+        <li>
+          <details>
+            <summary><strong>Celebraciones</strong></summary>
+            <ul>
+              <li><a href="#corte-director">Recordar es vivir; el corte del directxr</a></li>
+              <li><a href="#proyectos-curso">Proyectos en curso</a></li>
+              <li><a href="#planes-promesas">Planes y promesas</a></li>
+            </ul>
+          </details>
+        </li>
+
+        <!-- Contemplaciones -->
+        <li>
+          <a href="#contemplaciones"><strong>Contemplaciones y meditaciones sin etiqueta</strong></a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main>
+    <header>
+      <h1>Modernidad temprana, miradas, lecturas y otras indagaciones (pos)modernas</h1>
+      <p class="description">—Insertar descripción aquí—</p>
+    </header>
+  </main>
+
+</body>
+</html>
